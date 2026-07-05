@@ -13,7 +13,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We use your location to show nearby food spots.",
+        "NSFaceIDUsageDescription": "Deze app gebruikt Face ID om je favorieten en notities te beschermen."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -24,6 +28,7 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": ["expo-localization"]
   }
 }
